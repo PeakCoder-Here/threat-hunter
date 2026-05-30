@@ -1,0 +1,67 @@
+# ── Python ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.so
+
+# ── Virtual Environments ───────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# ── Environment Variables / Secrets ───────────────────
+.env
+.env.local
+.env.production
+*.env
+secrets.py
+
+# ── Database ───────────────────────────────────────────
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# ── ML Models (large binary files) ────────────────────
+ml/models/
+*.joblib
+*.pkl
+*.pickle
+
+# ── Reports (generated output) ────────────────────────
+reports/
+
+# ── Logs ───────────────────────────────────────────────
+*.log
+logs/
+
+# ── IDE / Editor ───────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS ─────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+Thumbs.db
+desktop.ini
+
+# ── Distribution / Build ───────────────────────────────
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# ── Testing ────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
